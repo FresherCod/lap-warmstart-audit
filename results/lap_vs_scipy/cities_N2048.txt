@@ -1,0 +1,8 @@
+beijing scipy 0.725 lap 4.570 crrt_noarr 0.601 | lap/scipy gm 6.34  noarr/scipy gm 0.77
+berlin scipy 0.552 lap 3.559 crrt_noarr 0.647 | lap/scipy gm 6.16  noarr/scipy gm 1.02
+hcm_large scipy 0.820 lap 4.093 crrt_noarr 0.847 | lap/scipy gm 4.69  noarr/scipy gm 0.96
+new_york scipy 0.700 lap 4.107 crrt_noarr 0.646 | lap/scipy gm 5.17  noarr/scipy gm 0.92
+rome scipy 0.742 lap 3.950 crrt_noarr 0.656 | lap/scipy gm 6.14  noarr/scipy gm 0.92
+shenzhen scipy 0.947 lap 4.238 crrt_noarr 0.951 | lap/scipy gm 4.53  noarr/scipy gm 0.88
+tokyo scipy 0.745 lap 3.885 crrt_noarr 0.682 | lap/scipy gm 5.50  noarr/scipy gm 0.93
+toronto scipy 0.646 lap 3.972 crrt_noarr 0.657 | lap/scipy gm 5.83  noarr/scipy gm 0.95

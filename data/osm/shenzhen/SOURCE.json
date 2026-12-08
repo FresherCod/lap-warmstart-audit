@@ -1,0 +1,13 @@
+{
+ "city": "shenzhen",
+ "bbox": [
+  22.4931,
+  114.00376,
+  22.5931,
+  114.11204
+ ],
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "bytes": 5599589,
+ "sha256": "3c4a23858aaf800771cd30fe7cc0edbccb7b3d2da393156d6a5bcdd404bf60e9",
+ "utc": "2026-11-29T06:58:51Z"
+}

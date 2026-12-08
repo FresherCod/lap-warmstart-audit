@@ -1,0 +1,13 @@
+{
+ "city": "hcm_large",
+ "bbox": [
+  10.7269,
+  106.65,
+  10.8269,
+  106.7518
+ ],
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "bytes": 10125407,
+ "sha256": "a1868b668b2c614ccc57f284bc93ff2e0fa8b9e97613ecd50b52c890b75241e6",
+ "utc": "2026-11-29T07:03:58Z"
+}

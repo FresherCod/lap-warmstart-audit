@@ -1,0 +1,13 @@
+{
+ "city": "new_york",
+ "bbox": [
+  40.7049,
+  -74.05001,
+  40.8049,
+  -73.91799
+ ],
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "bytes": 16019997,
+ "sha256": "73d52f723212640ee92eddecfdf16d2c884c7ac17a8f98c9557dea1a43dce8f9",
+ "utc": "2026-11-29T06:57:30Z"
+}

@@ -1,0 +1,98 @@
+beijing 1024 0 {'matrix': 1.875, 'scipy': 0.036, 'rowmin': 0.036, 'rdn_free': 0.036, 'oracle': 0.007, 'mcf': 0.051} 2.7
+beijing 1024 1 {'matrix': 1.845, 'scipy': 0.028, 'rowmin': 0.03, 'rdn_free': 0.031, 'oracle': 0.006, 'mcf': 0.04} 4.8
+beijing 1024 2 {'matrix': 1.855, 'scipy': 0.043, 'rowmin': 0.039, 'rdn_free': 0.043, 'oracle': 0.007, 'mcf': 0.07} 7.0
+new_york 1024 0 {'matrix': 4.544, 'scipy': 0.079, 'rowmin': 0.066, 'rdn_free': 0.075, 'oracle': 0.009, 'mcf': 0.204} 12.5
+new_york 1024 1 {'matrix': 5.468, 'scipy': 0.068, 'rowmin': 0.057, 'rdn_free': 0.063, 'oracle': 0.007, 'mcf': 0.241} 18.7
+new_york 1024 2 {'matrix': 5.562, 'scipy': 0.053, 'rowmin': 0.062, 'rdn_free': 0.062, 'oracle': 0.006, 'mcf': 0.223} 24.8
+tokyo 1024 0 {'matrix': 10.655, 'scipy': 0.052, 'rowmin': 0.065, 'rdn_free': 0.095, 'oracle': 0.013, 'mcf': 0.405} 37.4
+tokyo 1024 1 {'matrix': 16.672, 'scipy': 0.076, 'rowmin': 0.091, 'rdn_free': 0.105, 'oracle': 0.012, 'mcf': 0.502} 55.2
+tokyo 1024 2 {'matrix': 16.666, 'scipy': 0.073, 'rowmin': 0.066, 'rdn_free': 0.08, 'oracle': 0.012, 'mcf': 0.489} 72.9
+shenzhen 1024 0 {'matrix': 4.739, 'scipy': 0.113, 'rowmin': 0.073, 'rdn_free': 0.096, 'oracle': 0.013, 'mcf': 0.189} 78.9
+shenzhen 1024 1 {'matrix': 5.18, 'scipy': 0.104, 'rowmin': 0.074, 'rdn_free': 0.083, 'oracle': 0.014, 'mcf': 0.188} 84.9
+shenzhen 1024 2 {'matrix': 4.856, 'scipy': 0.093, 'rowmin': 0.065, 'rdn_free': 0.049, 'oracle': 0.008, 'mcf': 0.133} 90.3
+berlin 1024 0 {'matrix': 12.179, 'scipy': 0.141, 'rowmin': 0.12, 'rdn_free': 0.112, 'oracle': 0.008, 'mcf': 0.649} 105.3
+berlin 1024 1 {'matrix': 12.967, 'scipy': 0.094, 'rowmin': 0.08, 'rdn_free': 0.087, 'oracle': 0.011, 'mcf': 0.504} 119.3
+berlin 1024 2 {'matrix': 13.432, 'scipy': 0.112, 'rowmin': 0.094, 'rdn_free': 0.082, 'oracle': 0.008, 'mcf': 0.342} 133.7
+toronto 1024 0 {'matrix': 6.636, 'scipy': 0.097, 'rowmin': 0.085, 'rdn_free': 0.103, 'oracle': 0.018, 'mcf': 0.253} 141.6
+toronto 1024 1 {'matrix': 5.915, 'scipy': 0.057, 'rowmin': 0.068, 'rdn_free': 0.082, 'oracle': 0.007, 'mcf': 0.206} 148.3
+toronto 1024 2 {'matrix': 3.843, 'scipy': 0.095, 'rowmin': 0.062, 'rdn_free': 0.107, 'oracle': 0.008, 'mcf': 0.17} 152.9
+rome 1024 0 {'matrix': 12.012, 'scipy': 0.089, 'rowmin': 0.059, 'rdn_free': 0.071, 'oracle': 0.008, 'mcf': 0.586} 167.0
+rome 1024 1 {'matrix': 14.988, 'scipy': 0.112, 'rowmin': 0.079, 'rdn_free': 0.092, 'oracle': 0.014, 'mcf': 0.614} 183.2
+rome 1024 2 {'matrix': 12.355, 'scipy': 0.071, 'rowmin': 0.07, 'rdn_free': 0.045, 'oracle': 0.007, 'mcf': 0.337} 196.3
+beijing 2048 0 {'matrix': 3.895, 'scipy': 0.242, 'rowmin': 0.25, 'rdn_free': 0.249, 'oracle': 0.032, 'mcf': 0.091} 202.0
+beijing 2048 1 {'matrix': 4.016, 'scipy': 0.172, 'rowmin': 0.161, 'rdn_free': 0.19, 'oracle': 0.036, 'mcf': 0.063} 207.4
+beijing 2048 2 {'matrix': 3.747, 'scipy': 0.205, 'rowmin': 0.199, 'rdn_free': 0.206, 'oracle': 0.035, 'mcf': 0.069} 212.6
+new_york 2048 0 {'matrix': 8.05, 'scipy': 0.21, 'rowmin': 0.219, 'rdn_free': 0.225, 'oracle': 0.034, 'mcf': 0.181} 222.7
+new_york 2048 1 {'matrix': 8.039, 'scipy': 0.268, 'rowmin': 0.279, 'rdn_free': 0.313, 'oracle': 0.039, 'mcf': 0.188} 232.7
+new_york 2048 2 {'matrix': 8.067, 'scipy': 0.301, 'rowmin': 0.294, 'rdn_free': 0.313, 'oracle': 0.032, 'mcf': 0.196} 242.7
+tokyo 2048 0 {'matrix': 18.369, 'scipy': 0.341, 'rowmin': 0.316, 'rdn_free': 0.296, 'oracle': 0.04, 'mcf': 0.52} 264.3
+tokyo 2048 1 {'matrix': 22.724, 'scipy': 0.274, 'rowmin': 0.275, 'rdn_free': 0.251, 'oracle': 0.031, 'mcf': 0.309} 289.0
+tokyo 2048 2 {'matrix': 15.569, 'scipy': 0.654, 'rowmin': 0.563, 'rdn_free': 0.434, 'oracle': 0.037, 'mcf': 0.945} 308.5
+shenzhen 2048 0 {'matrix': 7.038, 'scipy': 0.659, 'rowmin': 0.403, 'rdn_free': 0.639, 'oracle': 0.049, 'mcf': 0.18} 319.1
+shenzhen 2048 1 {'matrix': 5.884, 'scipy': 0.543, 'rowmin': 0.461, 'rdn_free': 0.54, 'oracle': 0.038, 'mcf': 0.195} 328.0
+shenzhen 2048 2 {'matrix': 6.56, 'scipy': 0.597, 'rowmin': 0.414, 'rdn_free': 0.429, 'oracle': 0.049, 'mcf': 0.177} 337.4
+berlin 2048 0 {'matrix': 16.94, 'scipy': 0.288, 'rowmin': 0.346, 'rdn_free': 0.32, 'oracle': 0.042, 'mcf': 0.284} 357.6
+berlin 2048 1 {'matrix': 10.963, 'scipy': 0.255, 'rowmin': 0.241, 'rdn_free': 0.256, 'oracle': 0.033, 'mcf': 0.273} 370.4
+berlin 2048 2 {'matrix': 10.965, 'scipy': 0.212, 'rowmin': 0.228, 'rdn_free': 0.227, 'oracle': 0.035, 'mcf': 0.207} 383.1
+toronto 2048 0 {'matrix': 5.456, 'scipy': 0.309, 'rowmin': 0.296, 'rdn_free': 0.301, 'oracle': 0.034, 'mcf': 0.15} 390.7
+toronto 2048 1 {'matrix': 5.513, 'scipy': 0.355, 'rowmin': 0.346, 'rdn_free': 0.358, 'oracle': 0.039, 'mcf': 0.181} 398.4
+toronto 2048 2 {'matrix': 5.311, 'scipy': 0.222, 'rowmin': 0.204, 'rdn_free': 0.206, 'oracle': 0.032, 'mcf': 0.111} 405.2
+rome 2048 0 {'matrix': 16.049, 'scipy': 0.204, 'rowmin': 0.2, 'rdn_free': 0.221, 'oracle': 0.034, 'mcf': 0.257} 423.6
+rome 2048 1 {'matrix': 16.117, 'scipy': 0.383, 'rowmin': 0.344, 'rdn_free': 0.362, 'oracle': 0.039, 'mcf': 0.387} 442.1
+rome 2048 2 {'matrix': 16.237, 'scipy': 0.328, 'rowmin': 0.322, 'rdn_free': 0.332, 'oracle': 0.037, 'mcf': 0.379} 460.7
+beijing 4096 0 {'matrix': 7.83, 'scipy': 1.68, 'rowmin': 1.721, 'rdn_free': 1.648, 'oracle': 0.144, 'mcf': 0.144} 478.1
+beijing 4096 1 {'matrix': 7.901, 'scipy': 1.684, 'rowmin': 1.745, 'rdn_free': 1.751, 'oracle': 0.172, 'mcf': 0.143} 496.1
+beijing 4096 2 {'matrix': 7.946, 'scipy': 1.199, 'rowmin': 1.136, 'rdn_free': 1.333, 'oracle': 0.17, 'mcf': 0.107} 511.8
+new_york 4096 0 {'matrix': 16.543, 'scipy': 1.716, 'rowmin': 1.65, 'rdn_free': 1.746, 'oracle': 0.155, 'mcf': 0.256} 538.5
+new_york 4096 1 {'matrix': 16.163, 'scipy': 2.317, 'rowmin': 2.32, 'rdn_free': 2.2, 'oracle': 0.201, 'mcf': 0.322} 567.0
+new_york 4096 2 {'matrix': 16.275, 'scipy': 1.794, 'rowmin': 1.854, 'rdn_free': 1.866, 'oracle': 0.181, 'mcf': 0.259} 593.5
+tokyo 4096 0 {'matrix': 34.793, 'scipy': 2.662, 'rowmin': 2.955, 'rdn_free': 2.739, 'oracle': 0.15, 'mcf': 0.868} 644.7
+tokyo 4096 1 {'matrix': 42.436, 'scipy': 1.982, 'rowmin': 1.85, 'rdn_free': 1.859, 'oracle': 0.15, 'mcf': 0.653} 699.3
+tokyo 4096 2 {'matrix': 42.697, 'scipy': 2.776, 'rowmin': 2.679, 'rdn_free': 2.456, 'oracle': 0.225, 'mcf': 0.882} 756.8
+shenzhen 4096 0 {'matrix': 13.272, 'scipy': 3.489, 'rowmin': 2.62, 'rdn_free': 2.521, 'oracle': 0.223, 'mcf': 0.232} 785.7
+shenzhen 4096 1 {'matrix': 14.054, 'scipy': 2.446, 'rowmin': 3.803, 'rdn_free': 3.165, 'oracle': 0.215, 'mcf': 0.206} 816.4
+shenzhen 4096 2 {'matrix': 14.242, 'scipy': 5.896, 'rowmin': 6.294, 'rdn_free': 4.684, 'oracle': 0.298, 'mcf': 0.272} 856.7
+berlin 4096 0 {'matrix': 39.258, 'scipy': 2.344, 'rowmin': 1.708, 'rdn_free': 2.095, 'oracle': 0.229, 'mcf': 0.89} 911.1
+berlin 4096 1 {'matrix': 34.002, 'scipy': 1.872, 'rowmin': 2.109, 'rdn_free': 3.636, 'oracle': 0.178, 'mcf': 0.994} 960.9
+berlin 4096 2 {'matrix': 39.564, 'scipy': 2.912, 'rowmin': 2.142, 'rdn_free': 1.795, 'oracle': 0.15, 'mcf': 0.405} 1012.2
+toronto 4096 0 {'matrix': 10.611, 'scipy': 1.379, 'rowmin': 1.456, 'rdn_free': 1.456, 'oracle': 0.135, 'mcf': 0.181} 1031.7
+toronto 4096 1 {'matrix': 10.784, 'scipy': 2.042, 'rowmin': 2.184, 'rdn_free': 2.243, 'oracle': 0.167, 'mcf': 0.249} 1054.1
+toronto 4096 2 {'matrix': 11.174, 'scipy': 1.867, 'rowmin': 2.648, 'rdn_free': 2.737, 'oracle': 0.143, 'mcf': 0.409} 1079.4
+rome 4096 0 {'matrix': 48.041, 'scipy': 2.767, 'rowmin': 3.143, 'rdn_free': 3.16, 'oracle': 0.129, 'mcf': 0.735} 1146.6
+rome 4096 1 {'matrix': 66.748, 'scipy': 2.909, 'rowmin': 2.47, 'rdn_free': 2.941, 'oracle': 0.169, 'mcf': 1.039} 1228.9
+rome 4096 2 {'matrix': 67.938, 'scipy': 2.403, 'rowmin': 2.274, 'rdn_free': 2.347, 'oracle': 0.257, 'mcf': 0.815} 1311.2
+beijing 8192 0 {'matrix': 33.096, 'scipy': 16.365, 'rowmin': 18.91, 'rdn_free': 11.731, 'oracle': 0.946, 'mcf': 0.198} 1424.5
+new_york 8192 0 {'matrix': 32.281, 'scipy': 9.457, 'rowmin': 9.303, 'rdn_free': 12.505, 'oracle': 0.933, 'mcf': 0.408} 1515.6
+tokyo 8192 0 {'matrix': 59.041, 'scipy': 11.569, 'rowmin': 12.309, 'rdn_free': 12.557, 'oracle': 0.679, 'mcf': 0.819} 1636.8
+shenzhen 8192 0 {'matrix': 17.923, 'scipy': 11.887, 'rowmin': 12.043, 'rdn_free': 12.015, 'oracle': 1.132, 'mcf': 0.266} 1714.8
+berlin 8192 0 {'matrix': 43.671, 'scipy': 6.594, 'rowmin': 6.579, 'rdn_free': 6.784, 'oracle': 0.606, 'mcf': 0.446} 1797.7
+toronto 8192 0 {'matrix': 21.44, 'scipy': 13.365, 'rowmin': 14.355, 'rdn_free': 13.781, 'oracle': 0.769, 'mcf': 0.369} 1886.8
+rome 8192 0 {'matrix': 63.247, 'scipy': 8.828, 'rowmin': 9.591, 'rdn_free': 9.948, 'oracle': 0.821, 'mcf': 0.642} 2000.5
+1024 median s {'matrix': 5.915, 'scipy': 0.079, 'rowmin': 0.066, 'rdn_free': 0.082, 'oracle': 0.008, 'mcf': 0.241} mcf phases median 41.0 2000.5
+2048 median s {'matrix': 8.05, 'scipy': 0.288, 'rowmin': 0.294, 'rdn_free': 0.301, 'oracle': 0.036, 'mcf': 0.195} mcf phases median 60.0 2000.5
+4096 median s {'matrix': 16.275, 'scipy': 2.317, 'rowmin': 2.184, 'rdn_free': 2.243, 'oracle': 0.17, 'mcf': 0.322} mcf phases median 82.0 2000.5
+8192 median s {'matrix': 33.096, 'scipy': 11.569, 'rowmin': 12.043, 'rdn_free': 12.015, 'oracle': 0.821, 'mcf': 0.408} mcf phases median 143.0 2000.5
+{'N': 1024, 'ref': 'scipy', 'gm_ratio': 3.2091992588995972, 'ci_lo': 2.128515688741294, 'ci_hi': 4.752027467969097, 'n_cities': 7} 2000.5
+{'N': 1024, 'ref': 'matrix+scipy', 'gm_ratio': 0.035244689146182534, 'ci_lo': 0.03179207510613238, 'ci_hi': 0.03857187478601165, 'n_cities': 7} 2000.5
+{'N': 1024, 'ref': 'rowmin', 'gm_ratio': 3.649357619079093, 'ci_lo': 2.452659322985761, 'ci_hi': 5.267541381051217, 'n_cities': 7} 2000.5
+{'N': 1024, 'ref': 'rdn_free', 'gm_ratio': 3.334625387636659, 'ci_lo': 2.2193161621993194, 'ci_hi': 5.0404652823366165, 'n_cities': 7} 2000.5
+{'N': 1024, 'ref': 'oracle', 'gm_ratio': 25.90181785537976, 'ci_lo': 15.5128519519032, 'ci_hi': 40.45806138380708, 'n_cities': 7} 2000.5
+{'N': 1024, 'ref': 'matrix_share_of_dense', 'gm_ratio': 0.9885723429835386, 'ci_lo': 0.9758023201218238, 'ci_hi': 0.9956648698026255, 'n_cities': 7} 2000.5
+{'N': 2048, 'ref': 'scipy', 'gm_ratio': 0.6727687697269976, 'ci_lo': 0.4539540600588779, 'ci_hi': 0.9962274508137853, 'n_cities': 7} 2000.5
+{'N': 2048, 'ref': 'matrix+scipy', 'gm_ratio': 0.022536060654788064, 'ci_lo': 0.02008026475922031, 'ci_hi': 0.025193512127975812, 'n_cities': 7} 2000.5
+{'N': 2048, 'ref': 'rowmin', 'gm_ratio': 0.7174508713832232, 'ci_lo': 0.500416120281181, 'ci_hi': 1.0225045498397793, 'n_cities': 7} 2000.5
+{'N': 2048, 'ref': 'rdn_free', 'gm_ratio': 0.688768067569835, 'ci_lo': 0.4630611687277339, 'ci_hi': 1.043920708173208, 'n_cities': 7} 2000.5
+{'N': 2048, 'ref': 'oracle', 'gm_ratio': 5.644493649369017, 'ci_lo': 3.7514128214652667, 'ci_hi': 8.666122090251006, 'n_cities': 7} 2000.5
+{'N': 2048, 'ref': 'matrix_share_of_dense', 'gm_ratio': 0.9640201045748628, 'ci_lo': 0.9143468794118126, 'ci_hi': 0.9880933976572465, 'n_cities': 7} 2000.5
+{'N': 4096, 'ref': 'scipy', 'gm_ratio': 0.16806839159643502, 'ci_lo': 0.10671145556087891, 'ci_hi': 0.25732585093275046, 'n_cities': 7} 2000.5
+{'N': 4096, 'ref': 'matrix+scipy', 'gm_ratio': 0.015969996072814067, 'ci_lo': 0.014223682709237956, 'ci_hi': 0.018160915204335708, 'n_cities': 7} 2000.5
+{'N': 4096, 'ref': 'rowmin', 'gm_ratio': 0.16729394001786294, 'ci_lo': 0.1009981228501902, 'ci_hi': 0.2628137046410642, 'n_cities': 7} 2000.5
+{'N': 4096, 'ref': 'rdn_free', 'gm_ratio': 0.16495790424476775, 'ci_lo': 0.1053154811578524, 'ci_hi': 0.2557492966877878, 'n_cities': 7} 2000.5
+{'N': 4096, 'ref': 'oracle', 'gm_ratio': 2.1115541193014233, 'ci_lo': 1.2749706032117125, 'ci_hi': 3.5124294178799396, 'n_cities': 7} 2000.5
+{'N': 4096, 'ref': 'matrix_share_of_dense', 'gm_ratio': 0.9007153047911864, 'ci_lo': 0.7072101789082623, 'ci_hi': 0.965833001039244, 'n_cities': 7} 2000.5
+{'N': 8192, 'ref': 'scipy', 'gm_ratio': 0.03789286572396103, 'ci_lo': 0.02332349072723694, 'ci_hi': 0.05833093851678842, 'n_cities': 7} 2000.5
+{'N': 8192, 'ref': 'matrix+scipy', 'gm_ratio': 0.008568013919302083, 'ci_lo': 0.006489389476713105, 'ci_hi': 0.010339866696415645, 'n_cities': 7} 2000.5
+{'N': 8192, 'ref': 'rowmin', 'gm_ratio': 0.03601712153840099, 'ci_lo': 0.021825174602729026, 'ci_hi': 0.05740429274684151, 'n_cities': 7} 2000.5
+{'N': 8192, 'ref': 'rdn_free', 'gm_ratio': 0.03673227988735924, 'ci_lo': 0.02481852045938795, 'ci_hi': 0.05373758323639751, 'n_cities': 7} 2000.5
+{'N': 8192, 'ref': 'oracle', 'gm_ratio': 0.4937029210575868, 'ci_lo': 0.31737410256769544, 'ci_hi': 0.7636182533401661, 'n_cities': 7} 2000.5
+{'N': 8192, 'ref': 'matrix_share_of_dense', 'gm_ratio': 0.7734269200750308, 'ci_lo': 0.601247189026619, 'ci_hi': 0.8775218228983174, 'n_cities': 7} 2000.5

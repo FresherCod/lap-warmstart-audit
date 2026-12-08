@@ -1,0 +1,10 @@
+{
+ "epochs": 40,
+ "n_train": 400,
+ "n_val": 20,
+ "best_val_loss": 0.0010398004145827145,
+ "seconds": 5365.0,
+ "python": "3.14.10",
+ "torch": "2.15.0+cpu",
+ "numpy": "2.5.5"
+}

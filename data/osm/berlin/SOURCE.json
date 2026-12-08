@@ -1,0 +1,13 @@
+{
+ "city": "berlin",
+ "bbox": [
+  52.47,
+  13.32283,
+  52.57,
+  13.48717
+ ],
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "bytes": 32175306,
+ "sha256": "57176ef9c91b8c84e9a82a68d118520a3fd4a7f7ec925bb86628c3648d0721d3",
+ "utc": "2026-11-29T06:59:40Z"
+}

@@ -1,0 +1,13 @@
+{
+ "city": "tokyo",
+ "bbox": [
+  35.6312,
+  139.70554,
+  35.7312,
+  139.82866
+ ],
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "bytes": 17210381,
+ "sha256": "b3bd90bdc319f2deb420df46620ef8fd70314a00cba15984857849d50be411ff",
+ "utc": "2026-11-29T06:58:17Z"
+}

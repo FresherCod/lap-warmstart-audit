@@ -1,0 +1,3 @@
+protocol_v1.md sha256 f2ef87bd7da840c1ccdea287774af4d81cf5611d55424dc3f5658cd0e5acd2b5
+locked 2026-11-29 18:54:17 (local time)
+before any main-study evaluation; RowDualNet training (train_rdn.py, synthetic only) was already running

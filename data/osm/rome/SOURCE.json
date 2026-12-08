@@ -1,0 +1,13 @@
+{
+ "city": "rome",
+ "bbox": [
+  41.8528,
+  12.42922,
+  41.9528,
+  12.56358
+ ],
+ "endpoint": "https://overpass.kumi.systems/api/interpreter",
+ "bytes": 18769658,
+ "sha256": "77118a1e42dd2916fd93c46967d0d62c0921db20368b8a9ceebe0ec4277022b1",
+ "utc": "2026-11-29T07:03:12Z"
+}

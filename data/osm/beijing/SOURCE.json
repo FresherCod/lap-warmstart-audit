@@ -1,0 +1,13 @@
+{
+ "city": "beijing",
+ "bbox": [
+  39.8542,
+  116.34222,
+  39.9542,
+  116.47258
+ ],
+ "endpoint": "https://overpass.kumi.systems/api/interpreter",
+ "bytes": 4597006,
+ "sha256": "a7ccb2d94203361645b777ab345c26e50005c77a5c0a1eb70b6ff5823f8c3a5b",
+ "utc": "2026-11-29T06:56:43Z"
+}

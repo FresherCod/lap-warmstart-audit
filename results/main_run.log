@@ -1,0 +1,43 @@
+cities loaded 11.3
+validation dense {'crrt': 0.32620550000046933, 'rowmin': 0.2929042000005211} best rowmin alpha 0.25 86.0
+validation block {'crrt': 0.08466699999917182, 'rowmin': 0.08654300000034709} best crrt alpha 0.25 160.2
+validation geom {'crrt': 0.5768718999997873, 'rowmin': 0.5178798999995706} best rowmin alpha 1.0 183.5
+validation road {'crrt': 0.6854625999994823, 'rowmin': 0.6760696999999709} best rowmin alpha 0.125 206.1
+done dense 1024 212.9
+done block 1024 226.2
+done geom 1024 241.5
+done beijing 1024 257.7
+done new_york 1024 286.9
+done tokyo 1024 335.9
+done shenzhen 1024 354.5
+done berlin 1024 391.3
+done toronto 1024 410.5
+done rome 1024 466.1
+done dense 2048 501.2
+done block 2048 564.5
+done geom 2048 682.2
+done beijing 2048 735.2
+done new_york 2048 829.4
+done tokyo 2048 960.1
+done shenzhen 2048 1023.5
+done berlin 2048 1133.6
+done toronto 2048 1200.0
+done rome 2048 1338.2
+done dense 4096 1538.0
+done block 4096 1779.6
+done geom 4096 2432.1
+done beijing 4096 2720.5
+done new_york 4096 3093.4
+done tokyo 4096 3481.6
+done shenzhen 4096 3679.9
+done berlin 4096 4061.1
+done toronto 4096 4426.5
+done rome 4096 4968.8
+done dense 8192 5380.0
+done block 8192 5600.1
+done geom 8192 7254.2
+done beijing 8192 7678.9
+done new_york 8192 8139.4
+done tokyo 8192 8678.7
+done shenzhen 8192 9143.4
+done berlin 8192 9588.2

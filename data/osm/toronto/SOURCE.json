@@ -1,0 +1,13 @@
+{
+ "city": "toronto",
+ "bbox": [
+  43.6032,
+  -79.45231,
+  43.7032,
+  -79.31409
+ ],
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "bytes": 8680890,
+ "sha256": "009fc34a855f8bfdbbb770a2afa4a4f104da6c955ca8f0d194e3feaea37627c3",
+ "utc": "2026-11-29T07:00:21Z"
+}
