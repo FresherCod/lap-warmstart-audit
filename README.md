@@ -1,6 +1,6 @@
-# Code and data: an independent audit of learned duals for exact linear assignment
+# Code and data: evaluating learned duals for exact linear assignment
 
-Code, data and results for *How Much of a Neural Warm-Start Speedup Is the Baseline? An Independent Audit of Learned Duals for Exact Linear Assignment* (submitted to Mathematical Programming Computation). It contains:
+Code, data and results for *How Much of a Neural Warm-Start Speedup Is the Baseline? Evaluating Learned Duals for Exact Linear Assignment*. It contains:
 - all code (solvers, the RowDualNet re-implementation, the main study, the analysis);
 - the locked protocol;
 - per-instance results;
